@@ -1,0 +1,108 @@
+@charset "UTF-8";
+
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 배경 */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        180deg,
+        #2c3138 0%,
+        #1f2329 100%
+    );
+
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, "Noto Sans KR", sans-serif;
+}
+
+/* 카드 */
+.edit-container {
+    width: 520px;
+    padding: 42px 36px;
+    border-radius: 16px;
+
+    background: #f6f7f8;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+/* 제목 */
+.edit-container h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #2b2f34;
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+/* form */
+.edit-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* input 공통 */
+.edit-container input[type="text"] {
+    width: 100%;
+    padding: 12px 14px;
+
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid #cfd5dc;
+    background: #ffffff;
+    color: #2b2f34;
+
+    outline: none;
+    transition: border-color 0.15s ease,
+                box-shadow 0.15s ease;
+}
+
+.edit-container input::placeholder {
+    color: #9aa1a9;
+}
+
+.edit-container input:focus {
+    border-color: #3fb7a6;
+    box-shadow: 0 0 0 3px rgba(63, 183, 166, 0.18);
+}
+
+/* 내용 input (길어질 수 있으니 높이 확보) */
+.edit-container input[name="text"] {
+    min-height: 140px;
+}
+
+/* 버튼 */
+.edit-container button {
+    align-self: center;
+    margin-top: 10px;
+
+    padding: 12px 36px;
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+    background: #3fb7a6;
+    color: #ffffff;
+
+    transition: background 0.15s ease,
+                transform 0.12s ease,
+                box-shadow 0.12s ease;
+}
+
+.edit-container button:hover {
+    background: #36a596;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(63, 183, 166, 0.35);
+}

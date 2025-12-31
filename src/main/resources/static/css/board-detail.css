@@ -1,0 +1,221 @@
+@charset "UTF-8";
+
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 배경 */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        180deg,
+        #2c3138 0%,
+        #1f2329 100%
+    );
+
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, "Noto Sans KR", sans-serif;
+}
+
+/* 카드 */
+.detail-container {
+    width: 820px;
+    padding: 42px 36px;
+    border-radius: 16px;
+
+    background: #f6f7f8;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+/* 제목 */
+.detail-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2b2f34;
+    margin-bottom: 14px;
+}
+
+/* 작성자/버튼 */
+.detail-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #5a5f66;
+}
+
+.detail-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.inline-form {
+    display: inline;
+}
+
+/* 버튼 공통 */
+.detail-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+/* 수정 */
+.detail-btn.edit {
+    background: #e6e9ee;
+    color: #2b2f34;
+}
+
+.detail-btn.edit:hover {
+    background: #d9dee6;
+}
+
+/* 삭제 */
+.detail-btn.delete {
+    background: #f2dede;
+    color: #a94442;
+}
+
+.detail-btn.delete:hover {
+    background: #e6caca;
+}
+
+/* 구분선 */
+.detail-divider {
+    border: none;
+    height: 1px;
+    background: #d4d9df;
+    margin: 18px 0;
+}
+
+/* 본문 */
+.detail-content {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #2b2f34;
+    white-space: pre-line;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+.attach-wrap { margin-top: 16px; display: grid; gap: 12px; }
+.attach-img { max-width: 100%; border-radius: 10px; }
+.attach-video { width: 100%; border-radius: 10px; }
+
+
+/* 댓글 */
+.comment-section {
+    margin-top: 10px;
+}
+
+.comment-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #2b2f34;
+}
+
+.comment-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.comment-input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #cfd5dc;
+}
+
+.comment-input:focus {
+    outline: none;
+    border-color: #3fb7a6;
+    box-shadow: 0 0 0 3px rgba(63, 183, 166, 0.18);
+}
+
+.comment-btn {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background: #3fb7a6;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.comment-btn:hover {
+    background: #36a596;
+}
+
+/* 댓글 목록 */
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.comment-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid #e3e7ec;
+}
+
+.comment-writer {
+    font-size: 13px;
+    color: #3fb7a6;
+}
+
+.comment-text {
+    flex: 1;
+    font-size: 13px;
+    color: #2b2f34;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+/* 댓글 삭제 */
+.comment-delete-form {
+    margin-left: auto;
+}
+
+.comment-delete-btn {
+    background: none;
+    border: none;
+    color: #a94442;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.comment-delete-btn:hover {
+    text-decoration: underline;
+}
+
+/* 하단 */
+.detail-footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.detail-btn.back {
+    background: #e6e9ee;
+    color: #2b2f34;
+}
+
+.detail-btn.back:hover {
+    background: #d9dee6;
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+  <mapper namespace="com.example.demo.mapper.CommentMapper">
+  
+  	<select id="findCmt" resultType="Comment" parameterType="int">
+  		SELECT * FROM comment WHERE bid = #{bid} ORDER BY cid DESC
+  	</select>
+  	
+  	<select id="findCid" parameterType="int" resultType="Comment">
+  		SELECT * FROM comment WHERE cid=#{cid}	
+  	</select>
+  	
+  	<insert id="WriteCmt" parameterType="Comment">
+  		INSERT INTO comment (cmtext, bid, id) VALUES (#{cmtext}, #{bid}, #{id})
+  	</insert>
+  	
+  	<delete id="DeleteCmt" parameterType="int">
+  		DELETE FROM comment WHERE cid = #{cid}
+  	</delete>
+  	
+  </mapper>

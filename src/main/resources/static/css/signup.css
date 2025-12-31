@@ -1,0 +1,111 @@
+@charset "UTF-8";
+
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 배경 */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        180deg,
+        #2c3138 0%,
+        #1f2329 100%
+    );
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, "Noto Sans KR", sans-serif;
+    color: #e6e6e6;
+}
+
+/* 카드 (body > div 구조 그대로 사용) */
+body > div {
+    width: 360px;
+    padding: 42px 34px;
+    border-radius: 16px;
+    background: #f6f7f8;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    text-align: center;
+}
+
+/* 제목 */
+h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #2b2f34;
+    margin-bottom: 28px;
+}
+
+/* form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* 입력창 */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #cfd5dc;
+    background: #ffffff;
+    color: #2b2f34;
+    outline: none;
+    transition: border-color 0.15s ease,
+                box-shadow 0.15s ease;
+}
+
+input::placeholder {
+    color: #9aa1a9;
+}
+
+input:focus {
+    border-color: #3fb7a6; /* 민트 포인트 */
+    box-shadow: 0 0 0 3px rgba(63, 183, 166, 0.18);
+}
+
+/* 로그인 버튼 */
+button {
+    margin-top: 6px;
+    padding: 12px 0;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+    background: #3fb7a6; /* 민트 */
+    color: #ffffff;
+
+    transition: background 0.15s ease,
+                transform 0.12s ease,
+                box-shadow 0.12s ease;
+}
+
+button:hover {
+    background: #36a596;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(63, 183, 166, 0.35);
+}
+
+/* 회원가입 링크 */
+a {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #5a5f66;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #3fb7a6;
+    text-decoration: underline;
+}

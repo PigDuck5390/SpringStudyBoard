@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+  <mapper namespace="com.example.demo.mapper.BoardFileMapper">
+
+    <insert id="saveFile" parameterType="BoardFile">
+        INSERT INTO board_file (bid, origin_name, save_name, file_type, file_path)
+        VALUES (#{bid}, #{originName}, #{saveName}, #{fileType}, #{filePath})
+    </insert>
+
+    <select id="findByBid" parameterType="int" resultType="BoardFile">
+        SELECT
+            fid,
+            bid,
+            origin_name AS originName,
+            save_name AS saveName,
+            file_type AS fileType,
+            file_path AS filePath
+        FROM board_file
+        WHERE bid = #{bid}
+        ORDER BY fid ASC
+    </select>
+
+</mapper>
+  
